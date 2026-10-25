@@ -7,7 +7,7 @@ name = "Sharkey"
 description.en = "Microblogging platform"
 description.fr = "Platforme de Microblogging"
 
-version = "2025.4.7~ynh1"
+version = "2025.4.7~ynh2"
 
 maintainers = ["oufmilo"]
 
