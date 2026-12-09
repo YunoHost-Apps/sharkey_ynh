@@ -7,7 +7,7 @@ name = "Sharkey"
 description.en = "Microblogging platform"
 description.fr = "Platforme de Microblogging"
 
-version = "2025.4.7~ynh2"
+version = "2025.4.8~ynh1"
 
 maintainers = ["oufmilo"]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 [resources]
 
     [resources.sources.main]
-    url = "https://activitypub.software/TransFem-org/Sharkey/-/archive/2025.4.7/Sharkey-2025.4.7.tar.bz2"
-    sha256 = "8cb158b710c249d4a1acee103b56980cf265d45d0f17ec8da96f577d88cf35f6"
+    url = "https://activitypub.software/TransFem-org/Sharkey/-/archive/2025.4.8/Sharkey-2025.4.8.tar.bz2"
+    sha256 = "5ef7f5f41ccafb093e7c5bfcdf127df83f7a084e0ecb5df4c50766e03861d417"
     autoupdate.strategy = "latest_gitlab_release"
 
     [resources.sources.fluent-emojis]
